@@ -1,0 +1,13 @@
+[package]
+name = "causal-clock"
+version = "0.1.0"
+edition = "2024"
+description = "Vector clock and causal envelope for Composed Solutions platform"
+license = "MIT"
+
+[dependencies]
+node-identity = { path = "../node-identity" }
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"
